@@ -1,5 +1,7 @@
 # AGENTS.md
 
+[REPO_MAP.md](REPO_MAP.md) — карта исходников, документации и тестов по задачам.
+
 Toolkit contains the Sentry CLI, the Sentry MCP server, and shared code. Product-specific instructions live in their packages; start with the shared [documentation index](docs/README.md).
 
 ## Principles
